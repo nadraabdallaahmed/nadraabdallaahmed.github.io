@@ -13,7 +13,7 @@
   <link rel="canonical" href="https://nadraabdallaahmed.github.io/">
 
   <meta property="og:title" content="Nadra Abdalla Ahmed | Official Website">
-  <meta property="og:description" content="Entrepreneur, founder of Nadora Group, and builder of emerging brands with global ambitions.">
+  <meta property="og:description" content="Meet Nadra Abdalla Ahmed, entrepreneur and founder of Nadora Group.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nadraabdallaahmed.github.io/">
 
@@ -70,10 +70,11 @@
     }
 
     .topbar {
-      padding: 24px 8%;
+      padding: 22px 7%;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 20px;
       border-bottom: 1px solid var(--line);
       background: var(--white);
     }
@@ -82,6 +83,7 @@
       font-family: Georgia, serif;
       font-size: 23px;
       letter-spacing: 2px;
+      white-space: nowrap;
     }
 
     .brand span {
@@ -90,8 +92,10 @@
 
     nav {
       display: flex;
-      gap: 25px;
-      font-size: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      font-size: 11px;
       letter-spacing: 1px;
       text-transform: uppercase;
     }
@@ -101,27 +105,29 @@
     }
 
     .hero {
-      min-height: 590px;
-      padding: 90px 9%;
+      min-height: 620px;
+      padding: 75px 9%;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 50px;
+      gap: 55px;
       background:
         radial-gradient(ellipse at 85% 30%, #e9dfcf 0%, transparent 40%),
         var(--cream);
     }
 
     .hero-text {
-      max-width: 650px;
+      max-width: 590px;
+      flex: 1;
     }
 
-    .eyebrow {
+    .eyebrow,
+    .section-label {
       color: var(--gold);
       letter-spacing: 4px;
       font-size: 11px;
       text-transform: uppercase;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
 
     h1 {
@@ -129,7 +135,7 @@
       font-size: clamp(43px, 6vw, 76px);
       line-height: 1.12;
       font-weight: normal;
-      margin-bottom: 24px;
+      margin-bottom: 25px;
     }
 
     h1 span {
@@ -141,7 +147,7 @@
       color: var(--muted);
       max-width: 490px;
       font-size: 16px;
-      margin-bottom: 32px;
+      margin-bottom: 30px;
     }
 
     .button {
@@ -158,35 +164,26 @@
       background: var(--gold);
     }
 
-    .emblem {
-      width: 235px;
-      height: 235px;
-      min-width: 235px;
-      border: 1px solid var(--gold);
-      transform: rotate(45deg);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 30px;
+    .hero-portrait {
+      width: 320px;
+      height: 420px;
+      flex-shrink: 0;
+      padding: 8px;
+      border: 2px solid var(--gold);
+      background: var(--white);
+      box-shadow: 15px 15px 0 #e8dfd2;
     }
 
-    .emblem-inner {
-      transform: rotate(-45deg);
-      font-family: Georgia, serif;
-      color: var(--gold);
-      font-size: 105px;
+    .hero-portrait img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
     }
 
     section {
       padding: 90px 10%;
-    }
-
-    .section-label {
-      text-transform: uppercase;
-      letter-spacing: 4px;
-      font-size: 10px;
-      color: var(--gold);
-      margin-bottom: 15px;
     }
 
     h2 {
@@ -199,17 +196,40 @@
 
     .about {
       background: var(--white);
-      text-align: center;
+    }
+
+    .about-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 55px;
+      max-width: 1050px;
+      margin: auto;
+    }
+
+    .about-photo {
+      width: 270px;
+      height: 340px;
+      flex-shrink: 0;
+      padding: 7px;
+      border: 1px solid var(--gold);
+      background: var(--cream);
+    }
+
+    .about-photo img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
     }
 
     .about-content {
-      max-width: 760px;
-      margin: auto;
+      max-width: 590px;
     }
 
     .about-content p {
       color: var(--muted);
-      margin-bottom: 16px;
+      margin-bottom: 17px;
     }
 
     .ventures {
@@ -227,7 +247,7 @@
       padding: 38px;
       background: var(--white);
       border: 1px solid var(--line);
-      min-height: 230px;
+      min-height: 220px;
     }
 
     .venture-number {
@@ -249,6 +269,39 @@
       color: var(--muted);
     }
 
+    .gallery {
+      background: var(--white);
+      text-align: center;
+    }
+
+    .gallery-grid {
+      display: flex;
+      justify-content: center;
+      margin: 35px auto 0;
+    }
+
+    .gallery-item {
+      width: 100%;
+      max-width: 390px;
+      padding: 9px;
+      border: 1px solid var(--gold);
+      background: var(--cream);
+    }
+
+    .gallery-item img {
+      display: block;
+      width: 100%;
+      height: 460px;
+      object-fit: cover;
+    }
+
+    .gallery-item figcaption {
+      padding: 15px;
+      font-family: Georgia, serif;
+      color: var(--dark);
+      font-size: 16px;
+    }
+
     .vision {
       background: var(--dark);
       color: var(--white);
@@ -267,7 +320,7 @@
     }
 
     .contact {
-      background: var(--white);
+      background: var(--cream);
       text-align: center;
     }
 
@@ -290,22 +343,23 @@
       color: var(--gold);
     }
 
-    @media (max-width: 700px) {
+    @media (max-width: 750px) {
       .topbar {
-        padding: 20px 6%;
+        padding: 20px 5%;
         flex-direction: column;
         gap: 15px;
       }
 
       nav {
-        gap: 14px;
+        gap: 13px;
         font-size: 10px;
       }
 
       .hero {
-        padding: 75px 8%;
+        padding: 65px 8%;
         flex-direction: column;
         text-align: center;
+        gap: 45px;
       }
 
       .hero-text p {
@@ -313,14 +367,9 @@
         margin-right: auto;
       }
 
-      .emblem {
-        width: 155px;
-        height: 155px;
-        min-width: 155px;
-      }
-
-      .emblem-inner {
-        font-size: 72px;
+      .hero-portrait {
+        width: 260px;
+        height: 340px;
       }
 
       section {
@@ -331,8 +380,23 @@
         font-size: 34px;
       }
 
+      .about-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 35px;
+      }
+
+      .about-photo {
+        width: 230px;
+        height: 290px;
+      }
+
       .venture-grid {
         grid-template-columns: 1fr;
+      }
+
+      .gallery-item img {
+        height: 400px;
       }
     }
   </style>
@@ -346,6 +410,7 @@
     <nav>
       <a href="#about">About</a>
       <a href="#ventures">Ventures</a>
+      <a href="#gallery">Gallery</a>
       <a href="#vision">Vision</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -353,9 +418,14 @@
 
   <main>
 
+    <!-- HOMEPAGE AND FIRST PHOTOGRAPH -->
+
     <section class="hero">
       <div class="hero-text">
-        <div class="eyebrow">Entrepreneur · Founder · Visionary</div>
+
+        <div class="eyebrow">
+          Entrepreneur · Founder · Visionary
+        </div>
 
         <h1>
           Nadra Abdalla<br>
@@ -368,41 +438,69 @@
           international opportunities.
         </p>
 
-        <a href="#about" class="button">Discover My Story</a>
+        <a href="#about" class="button">
+          Discover My Story
+        </a>
+
       </div>
 
-      <div class="emblem" aria-label="Nadra personal monogram">
-        <div class="emblem-inner">N</div>
+      <div class="hero-portrait">
+        <img
+          src="10C4EE52-A40E-4B0A-801F-620B5657F4D3.png"
+          alt="Nadra Abdalla Ahmed, entrepreneur and founder of Nadora Group">
       </div>
     </section>
+
+    <!-- ABOUT ME AND SECOND PHOTOGRAPH -->
 
     <section class="about" id="about">
-      <div class="about-content">
-        <div class="section-label">A Little About Me</div>
 
-        <h2>Purpose. Vision. Ambition.</h2>
+      <div class="about-container">
 
-        <p>
-          I am Nadra Abdalla Ahmed, an entrepreneur based
-          in Nairobi, Kenya, and the Founder of Nadora Group.
-        </p>
+        <div class="about-photo">
+          <img
+            src="32DA44D7-A3B1-459D-9DF3-E9046409A109.png"
+            alt="Nadra Abdalla Ahmed">
+        </div>
 
-        <p>
-          My interests include entrepreneurship, brand
-          development, fragrance, fashion, beauty, luxury
-          products, manufacturing, commerce and technology.
-        </p>
+        <div class="about-content">
 
-        <p>
-          My ambition is to develop distinctive brands and
-          meaningful products with a long-term international
-          outlook.
-        </p>
+          <div class="section-label">
+            A Little About Me
+          </div>
+
+          <h2>Purpose. Vision. Ambition.</h2>
+
+          <p>
+            I am Nadra Abdalla Ahmed, an entrepreneur
+            based in Nairobi, Kenya, and the Founder
+            of Nadora Group.
+          </p>
+
+          <p>
+            My interests include entrepreneurship,
+            brand development, fragrance, fashion,
+            beauty, luxury products, manufacturing,
+            commerce and technology.
+          </p>
+
+          <p>
+            My ambition is to develop distinctive
+            brands and meaningful products with a
+            long-term international outlook.
+          </p>
+
+        </div>
       </div>
     </section>
 
+    <!-- BUSINESS VENTURES -->
+
     <section class="ventures" id="ventures">
-      <div class="section-label">My Business Journey</div>
+
+      <div class="section-label">
+        My Business Journey
+      </div>
 
       <h2>Building Something Meaningful.</h2>
 
@@ -410,7 +508,9 @@
 
         <article class="venture">
           <div class="venture-number">01</div>
+
           <h3>Nadora Group</h3>
+
           <p>
             An emerging business group being developed
             with interests across consumer brands,
@@ -420,39 +520,82 @@
 
         <article class="venture">
           <div class="venture-number">02</div>
+
           <h3>Nadora Fragrances</h3>
+
           <p>
-            A fragrance venture in development, bringing
-            together the world of scent, elegance and
-            modern luxury.
+            A fragrance venture in development,
+            bringing together the world of scent,
+            elegance and modern luxury.
           </p>
         </article>
 
       </div>
     </section>
 
+    <!-- THIRD PHOTOGRAPH AND PERSONAL GALLERY -->
+
+    <section class="gallery" id="gallery">
+
+      <div class="section-label">
+        Personal Gallery
+      </div>
+
+      <h2>A Glimpse of Nadra.</h2>
+
+      <div class="gallery-grid">
+
+        <figure class="gallery-item">
+
+          <img
+            src="IMG_2414.jpeg"
+            alt="Nadra Abdalla Ahmed, entrepreneur">
+
+          <figcaption>
+            Nadra Abdalla Ahmed
+          </figcaption>
+
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ENTREPRENEURIAL VISION -->
+
     <section class="vision" id="vision">
-      <div class="section-label">Looking Ahead</div>
+
+      <div class="section-label">
+        Looking Ahead
+      </div>
 
       <h2>A Vision Beyond Boundaries.</h2>
 
       <p>
-        I believe in starting with purpose, building with
-        intention and pursuing opportunities that create
-        lasting value. The journey is just beginning.
+        I believe in starting with purpose, building
+        with intention and pursuing opportunities
+        that create lasting value.
+
+        The journey is just beginning.
       </p>
+
     </section>
 
+    <!-- CONTACT -->
+
     <section class="contact" id="contact">
-      <div class="section-label">Connect</div>
+
+      <div class="section-label">
+        Connect
+      </div>
 
       <h2>Let's Connect.</h2>
 
       <p>
         Welcome to my official online space.
-        More of my professional journey, ventures and
-        projects will be shared here.
+        More of my professional journey, ventures
+        and projects will be shared here.
       </p>
+
     </section>
 
   </main>
@@ -464,4 +607,3 @@
 
 </body>
 </html>
-
